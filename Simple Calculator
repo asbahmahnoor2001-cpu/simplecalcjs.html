@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Simple Calculator</title>
+</head>
+
+<body>
+<script>
+        var num1 = 12.6;
+        var num2 = 54;
+
+document.write("<br>")
+    //addition
+        var add = num1 + num2;
+        document.write("Addition: " + add);
+    //multiplication
+document.write("<br><br>")
+        var mul = num1 * num2;
+        document.write("Multiplication: " + mul);
+    //division
+document.write("<br><br>")
+        var div = num2 / num1;
+        document.write("Division: " + div);
+    //subtraction
+document.write("<br><br>")
+        var sub = num2 - num1;
+        document.write("Subtraction: " + sub);
+</script>
+    <!-- External Javascript-->
+    <script src="script.js"></script>
+</body>
+
+</html>
